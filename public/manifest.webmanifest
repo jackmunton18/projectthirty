@@ -1,0 +1,18 @@
+{
+    "display": "standalone",
+    "name": "project thirty",
+    "short_name": "project thirty",
+    "start_url": "/",
+    "scope": "/",
+    "lang": "en-GB",
+    "theme_color": "#f9efe3",
+    "display": "standalone",
+    "icons": [
+        {
+            "src": "/ginger.jpg",
+            "sizes": "400x400",
+            "type": "image/jpg"
+        }
+    ]
+
+}
